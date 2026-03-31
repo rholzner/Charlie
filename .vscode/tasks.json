@@ -1,0 +1,28 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build Copilot Sample",
+			"type": "shell",
+			"command": "dotnet",
+			"args": [
+				"build",
+				"Charlie.csproj"
+			],
+			"isBackground": false,
+			"group": "build"
+		},
+		{
+			"label": "Run Copilot Sample",
+			"type": "shell",
+			"command": "dotnet",
+			"args": [
+				"run",
+				"--project",
+				"Charlie.csproj"
+			],
+			"isBackground": false,
+			"group": "build"
+		}
+	]
+}
